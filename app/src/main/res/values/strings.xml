@@ -22,4 +22,24 @@
     <string name="admin_reset_success">Demo data reset to baseline Laurier state.</string>
     <string name="admin_unauthorized">Unauthorized: Admin access required.</string>
     <string name="admin_logout">Switch Role</string>
+
+    <!-- Minor Detail: Checklist & Career Outcomes (Issues #7 & #8) -->
+    <string name="detail_back">&#8592; Back</string>
+    <string name="detail_type_credits">%1$s  ·  %2$s credits</string>
+    <string name="detail_bookmark">Bookmark</string>
+    <string name="detail_bookmarked">Bookmarked ✓</string>
+    <string name="detail_bookmark_added">Added to your bookmarks.</string>
+    <string name="detail_bookmark_removed">Removed from your bookmarks.</string>
+    <string name="detail_progress_heading">Your progress</string>
+    <string name="detail_progress_summary">%1$s of %2$s credits complete · %3$d%%</string>
+    <string name="detail_remaining_summary">Remaining: %1$s credits · %2$d courses (%3$s)</string>
+    <string name="detail_all_complete">All courses complete. Nice work!</string>
+    <string name="detail_checklist_heading">Course checklist</string>
+    <string name="detail_course_credits">%1$s cr</string>
+    <string name="detail_careers_heading">Career outcomes</string>
+    <string name="detail_careers_empty">No career paths listed for this program yet.</string>
+    <string name="detail_error_missing_program">No program selected.</string>
+    <string name="detail_error_not_found">That program could not be found.</string>
+    <string name="detail_error_load">Could not load program details.</string>
+    <string name="detail_error_save">Could not save your change. Please try again.</string>
 </resources>
